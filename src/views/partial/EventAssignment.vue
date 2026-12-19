@@ -13,7 +13,7 @@
 				<div v-else-if="!user.data" class="sign_up_err">Log in to sign up</div>
 				<div v-else-if="user.data.member === false" class="sign_up_err">You are not a member of ZMA</div>
 				<div v-else-if="!user.data.ableToStaffEvents" class="sign_up_err">You are not currently able to staff events</div>
-				<div v-else-if="assignedPositions"class="sign_up_err">You have been assigned a position. Contact the EC if you need to cancel.</div>
+				<div v-else-if="assignedPositions" class="sign_up_err">You have been assigned a position. Contact the EC if you need to cancel.</div>
 				<div v-else-if="requestedPositions" class="requested_pos">
 					You have requested<br />
 					{{currentUserRequests || 'No preference'}}<br />
