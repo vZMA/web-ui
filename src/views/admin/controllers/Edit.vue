@@ -198,6 +198,7 @@ export default {
                 oi: this.controller.oi,
                 vis: this.controller.vis,
                 ableToRequestTraining: this.controller.ableToRequestTraining || false,
+                ableToStaffEvents: this.controller.ableToStaffEvents || false,
             };
             this.controller.certifications.forEach(cert => {
     			if (!cert.code.endsWith('s')) {
