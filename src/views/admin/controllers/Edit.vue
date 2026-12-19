@@ -47,6 +47,15 @@
 							>
 								{{ form.ableToRequestTraining ? 'ON' : 'OFF' }}
 							</button>
+							<label class="toggle-label">Able to staff events:</label>
+							<button 
+								type="button" 
+								@click="form.ableToStaffEvents = !form.ableToSraffEvents"
+								class="toggle-btn"
+								:class="{ 'active': form.ableToStaffEvents }"
+							>
+								{{ form.ableToStaffEvents ? 'ON' : 'OFF' }}
+							</button>
 						</div>
 					</div>
 					<div class="input-field col s12">
@@ -142,6 +151,7 @@ export default {
                 oi: "",
                 vis: false,
                 ableToRequestTraining: false,
+				ableToStaffEvents: false,
                 certs: {
                     zmo: false,
                     zma: false,
