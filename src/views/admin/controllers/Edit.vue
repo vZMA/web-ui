@@ -50,7 +50,7 @@
 							<label class="toggle-label">Able to staff events:</label>
 							<button 
 								type="button" 
-								@click="form.ableToStaffEvents = !form.ableToSraffEvents"
+								@click="form.ableToStaffEvents = !form.ableToStaffEvents"
 								class="toggle-btn"
 								:class="{ 'active': form.ableToStaffEvents }"
 							>
